@@ -1,7 +1,71 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contact | Roets and Co Accounting Services</title><meta name="description" content="Contact Roets and Co to book a consultation."><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></head><body><main><section class="reveal" data-fill><h2 class="title">Contact Us</h2><p>Reach out with a question or to book a free first consultation. We reply by email.</p>
-<div class="contact-grid" style="margin-top:1.5rem"><div class="contact-card"><h3>Our Details</h3><p><strong>Phone:</strong> {phone}</p><p><strong>Email:</strong> {email}</p><p><strong>Address:</strong> {address}</p><p><strong>Hours:</strong> {hours}</p></div>
-<form class="form" id="form" novalidate><div class="field"><label for="name">Your name</label><input id="name" autocomplete="name"><small class="err"></small></div><div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email"><small class="err"></small></div><div class="field"><label for="phone">Phone (optional)</label><input id="phone" type="tel" autocomplete="tel"></div>
-<div class="field"><label for="topic">I need help with</label><select id="topic"><option>Accounting &amp; bookkeeping</option><option>Tax services</option><option>Consulting &amp; advisory</option><option>Something else</option></select></div><div class="field"><label for="msg">Message</label><textarea id="msg"></textarea><small class="err"></small></div>
-<button class="btn" type="submit">Send message</button><p class="ok" id="ok" role="status" hidden>Thank you. Your email app has opened with your message ready to send.</p></form></div>
-<iframe class="map" id="map" title="Map" loading="lazy"></iframe></section>
-</main><script src="site.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Roets and Co Accounting Services</title>
+    <meta name="description" content="Contact Roets and Co to book a consultation.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  </head>
+  
+  <body>
+    <main>
+      <section class="reveal" data-fill>
+        <h2 class="title">Contact Us</h2>
+        <p>Reach out with a question or to book a free first consultation. We reply by email.</p>
+        
+      <div class="contact-grid" style="margin-top:1.5rem">
+      <div class="contact-card">
+        <h3>Our Details</h3>
+        <p><strong>Phone:</strong> {phone}</p>
+        <p><strong>Email:</strong> {email}</p>
+        <p><strong>Address:</strong> {address}</p>
+        <p><strong>Hours:</strong> {hours}</p>
+      </div>
+        
+  <form class="form" id="form" novalidate>
+    <div class="field">
+      <label for="name">Your name</label>
+      <input id="name" autocomplete="name">
+      <small class="err"></small>
+    </div>
+    
+    <div class="field">
+      <label for="email">Email address</label>
+      <input id="email" type="email" autocomplete="email">
+      <small class="err"></small>
+    </div>
+    
+    <div class="field">
+      <label for="phone">Phone (optional)</label>
+      <input id="phone" type="tel" autocomplete="tel">
+    </div>
+
+    <div class="field">
+      <label for="topic">I need help with</label>
+      <select id="topic">
+        <option>Accounting &amp; bookkeeping</option>
+        <option>Tax services</option>
+        <option>Consulting &amp; advisory</option>
+        <option>Something else</option>
+      </select>
+    </div>
+    
+    <div class="field">
+      <label for="msg">Message</label>
+      <textarea id="msg"></textarea>
+      <small class="err"></small>
+    </div>
+    
+  <button class="btn" type="submit">Send message</button>
+    <p class="ok" id="ok" role="status" hidden>Thank you. Your email app has opened with your message ready to send.</p>
+</form>
+    </div>
+        
+<iframe class="map" id="map" title="Map" loading="lazy"></iframe>
+        
+        </section>
+  </main>
+    
+<script src="site.js"></script></body></html>
